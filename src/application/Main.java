@@ -14,12 +14,15 @@ public class Main {
         System.out.print("Name: ");
         String name = sc.nextLine();
         System.out.print("Price: ");
-        double price = sc.nextDouble();
-
-
+        double price = sc.nextDouble(); 
         Product product = new Product(name, price);
-        System.out.println();
 
+        product.setName("Computer");
+        System.out.println("Updated name: " + product.getName());
+        product.setPrice(1200.00);
+        System.out.println("Updated price: " + product.getPrice());
+
+        System.out.println();
         System.out.println("Product data: " + product.toString());
         System.out.println();
 
